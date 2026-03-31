@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx:*)",
+      "Bash(mkdir -p /tmp/landing-backup)",
+      "Bash(mv .context .kanban CLAUDE.md /tmp/landing-backup/)"
+    ]
+  }
+}
