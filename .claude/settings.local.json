@@ -3,7 +3,14 @@
     "allow": [
       "Bash(npx:*)",
       "Bash(mkdir -p /tmp/landing-backup)",
-      "Bash(mv .context .kanban CLAUDE.md /tmp/landing-backup/)"
+      "Bash(mv .context .kanban CLAUDE.md /tmp/landing-backup/)",
+      "Bash(cp:*)",
+      "Bash(npm install:*)",
+      "Bash(ls /Users/aliakbar/Downloads/landing-new/tailwind.config.*)",
+      "Bash(rm -f /Users/aliakbar/Downloads/landing-new/tailwind.config.*)",
+      "Bash(npm run:*)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(find /Users/aliakbar/Downloads/landing-new/.kanban -name *.png -o -name *.jpg -o -name *.jpeg)"
     ]
   }
 }
